@@ -5,3 +5,4 @@ def test_add():
     assert addition3(2, 3, 4) == 9
     assert addition3(0, 0, 0) == 0
     assert addition3(-1, -2, -3) == -6
+    assert addition3(10, 20, 30) == 60git add .
